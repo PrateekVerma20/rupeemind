@@ -10,13 +10,13 @@
     "type-check": "tsc --noEmit"
   },
   "dependencies": {
-    "next": "14.0.4",
+    "@anthropic-ai/sdk": "^0.25.0",
+    "clsx": "^2.1.0",
+    "date-fns": "^3.0.6",
+    "next": "^16.2.1",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
-    "@anthropic-ai/sdk": "^0.25.0",
-    "recharts": "^2.10.3",
-    "date-fns": "^3.0.6",
-    "clsx": "^2.1.0"
+    "recharts": "^2.10.3"
   },
   "devDependencies": {
     "@types/node": "^20.10.0",
